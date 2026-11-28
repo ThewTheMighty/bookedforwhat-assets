@@ -1005,5 +1005,75 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "7b30f69d4a28a6fc37c3974ca89e3bab508a30cc9e71195db7b67d9444095d39"
+  },
+  {
+    "path": "mugshots/1984-ozzy-osbourne-booking-photograph-shelby-county-justice-complex-memphis-cutout.png",
+    "source_title": "Ozzy Osbourne, booking photograph, Shelby County Justice Complex, Memphis, 1984",
+    "source_url": "https://media.zenfs.com/en/the_scroller_926/90e21b2ee085689fb3a8b4c90d58eeea",
+    "licence": "Booking photograph, agency record (Shelby County, Tennessee); published copy",
+    "year": 1984,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "9f0f1781bd96469b1c588455a90e38d74fd831be8645e6ad7a889c9a0883672d"
+  },
+  {
+    "path": "mugshots/1897-1933-owen-williams-labourer-of-penterbach-nlw-ms-23203b-32r-cutout.png",
+    "source_title": "File:Owen Williams, labourer of penterbach (NLW MS 23203B, 32r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Owen_Williams%2C_labourer_of_penterbach_%28NLW_MS_23203B%2C_32r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "6dafd668a313d6f6fbbe229f4f91ba8e32af5a1d1364418ebb78fd9592ac06e4"
+  },
+  {
+    "path": "mugshots/1967-mick-jagger-booking-photograph-west-sussex-constabulary-1967-cutout.png",
+    "source_title": "Mick Jagger, booking photograph, West Sussex Constabulary, 1967",
+    "source_url": "https://media.zenfs.com/en/the_scroller_926/6264db8980ba4a30186c4b2ac51d4c9d",
+    "licence": "Booking photograph, police record; UK Crown copyright in a 1967 photograph expired in 2017",
+    "year": 1967,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "4981f6252c00ef1899a27b5930e05ce43fc3b04a68dcbaa65b93b71845f94f68"
+  },
+  {
+    "path": "mugshots/1897-1933-george-williams-tramp-and-labourer-of-liverpool-nlw-ms-23203b-29v-cutout.png",
+    "source_title": "File:George Williams, tramp and labourer of Liverpool (NLW MS 23203B, 29v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/George_Williams%2C_tramp_and_labourer_of_Liverpool_%28NLW_MS_23203B%2C_29v%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "e5bc17d71f8890a83ed727bdaa416e867f1be4d294008b184a39b9755b41b107"
+  },
+  {
+    "path": "mugshots/1931-al-capone-bertillon-photographs-united-states-department-of-justice-19-cutout.png",
+    "source_title": "Al Capone, Bertillon photographs, United States Department of Justice, 1931",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/AlCaponemugshotCPD.jpg",
+    "licence": "Public domain",
+    "year": 1931,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "45c35bf148d1d1f76657b189f55db0e3c236266c7e108b14238d216342ffb5ea"
+  },
+  {
+    "path": "mugshots/1906-robert-trotter-mug-shot-cutout.png",
+    "source_title": "File:Robert Trotter (mug shot).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Robert_Trotter_%28mug_shot%29.jpg",
+    "licence": "Public domain",
+    "year": 1906,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "ae73b1f72ac42afb20165166e51be2c8c14ccbc0929df75973a2ba12c7af031a"
+  },
+  {
+    "path": "mugshots/1965-johnny-cash-booking-photograph-el-paso-county-sheriff-s-department-196-cutout.png",
+    "source_title": "Johnny Cash, booking photograph, El Paso County Sheriff's Department, 1965",
+    "source_url": "https://media.zenfs.com/en/the_scroller_926/aff09b7849283388658740b1ee89f8e8",
+    "licence": "Booking photograph, agency record; published copy",
+    "year": 1965,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "d1ef8399cae02dd447cfeb930473a465dd3fb73c02b670a9cd8da43d4c2d7d4e"
   }
 ]
