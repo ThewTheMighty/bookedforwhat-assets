@@ -1105,5 +1105,15 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "e9581cfb4d90d3e3c63a3b7b489a8f390b21c661bb77b736ce3641b5234d9c49"
+  },
+  {
+    "path": "mugshots/1897-1933-john-king-tramp-labourer-of-limerick-nlw-ms-23203b-25r-cutout.png",
+    "source_title": "File:John King, tramp labourer of Limerick (NLW MS 23203B, 25r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/John_King%2C_tramp_labourer_of_Limerick_%28NLW_MS_23203B%2C_25r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "7bb496521fd8062022d6ab42bc69fc06661eb6258566d3fe7c962506a600d870"
   }
 ]
