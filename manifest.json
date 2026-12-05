@@ -1115,5 +1115,45 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "7bb496521fd8062022d6ab42bc69fc06661eb6258566d3fe7c962506a600d870"
+  },
+  {
+    "path": "mugshots/2018-wayne-rooney-booking-photograph-loudoun-county-sheriff-s-office-virgin-cutout.png",
+    "source_title": "Wayne Rooney, booking photograph, Loudoun County Sheriff's Office, Virginia, 2018",
+    "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2019/01/DwP2fbpXgAIGGEq.jpg",
+    "licence": "Booking photograph, agency record (Loudoun County, Virginia); published copy",
+    "year": 2018,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "715aff139a87fec439dc33ac84f9082ef424d274b04ddead7f4d9c6517a54213"
+  },
+  {
+    "path": "mugshots/2015-vanilla-ice-booking-photograph-palm-beach-county-sheriff-s-office-2015-cutout.png",
+    "source_title": "Vanilla Ice, booking photograph, Palm Beach County Sheriff's Office, 2015",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Floridian_mugshot_of_Vanilla_Ice.jpg",
+    "licence": "Public domain (Wikimedia Commons); agency record",
+    "year": 2015,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "6c9c39723912bf44e4f9aa131e12f0f11cf04cec2ce043f0620d2eb0c41e1d07"
+  },
+  {
+    "path": "mugshots/1897-1933-john-jones-of-penparcau-nlw-ms-23203b-13r-cutout.png",
+    "source_title": "File:John Jones of Penparcau (NLW MS 23203B, 13r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/John_Jones_of_Penparcau_%28NLW_MS_23203B%2C_13r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "b741448b726951f07723bf344d92ca12e03e785c24ffe34ce4ce8cab2f4385f9"
+  },
+  {
+    "path": "mugshots/1897-1933-joseph-armstrong-labourer-of-sunderland-nlw-ms-23203b-34v-cutout.png",
+    "source_title": "File:Joseph Armstrong, labourer of Sunderland (NLW MS 23203B, 34v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Joseph_Armstrong%2C_labourer_of_Sunderland_%28NLW_MS_23203B%2C_34v%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "e11f1ae3fcbf54d752814c121981c56be0c6904d749335efb54534917722270a"
   }
 ]
