@@ -1085,5 +1085,15 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "e76fa4e622f624aae772104f132f8127cbed5cb9ae8e49ef3bfa67ba2c96e21c"
+  },
+  {
+    "path": "mugshots/1897-1933-george-graham-labourer-of-ashton-under-lyne-nlw-ms-23203b-24r-cutout.png",
+    "source_title": "File:George Graham, labourer of Ashton under Lyne (NLW MS 23203B, 24r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/George_Graham%2C_labourer_of_Ashton_under_Lyne_%28NLW_MS_23203B%2C_24r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "4ec24b8c7176a8c6652f13735789f15da0bde38589c5571860df610df9f2bb45"
   }
 ]
