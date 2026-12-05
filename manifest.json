@@ -1075,5 +1075,15 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "d1ef8399cae02dd447cfeb930473a465dd3fb73c02b670a9cd8da43d4c2d7d4e"
+  },
+  {
+    "path": "mugshots/1897-1933-anne-williams-pedlar-born-at-swansea-nlw-ms-23203b-31v-cutout.png",
+    "source_title": "File:Anne Williams, pedlar born at Swansea (NLW MS 23203B, 31v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Anne_Williams%2C_pedlar_born_at_Swansea_%28NLW_MS_23203B%2C_31v%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "e76fa4e622f624aae772104f132f8127cbed5cb9ae8e49ef3bfa67ba2c96e21c"
   }
 ]
