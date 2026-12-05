@@ -1095,5 +1095,15 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "4ec24b8c7176a8c6652f13735789f15da0bde38589c5571860df610df9f2bb45"
+  },
+  {
+    "path": "mugshots/1897-1933-james-tobin-taylor-labourer-of-staleybridge-nlw-ms-23203b-40v-cutout.png",
+    "source_title": "File:James Tobin (Taylor) labourer of Staleybridge (NLW MS 23203B, 40v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/James_Tobin_%28Taylor%29_labourer_of_Staleybridge_%28NLW_MS_23203B%2C_40v%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "e9581cfb4d90d3e3c63a3b7b489a8f390b21c661bb77b736ce3641b5234d9c49"
   }
 ]
