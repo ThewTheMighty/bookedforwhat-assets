@@ -1155,5 +1155,75 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "e11f1ae3fcbf54d752814c121981c56be0c6904d749335efb54534917722270a"
+  },
+  {
+    "path": "mugshots/haddish-2022-cutout.png",
+    "source_title": "Tiffany Haddish, booking photograph, Fayette County Sheriff's Office, Georgia, 2022",
+    "source_url": "https://images.foxtv.com/static.fox5atlanta.com/www.fox5atlanta.com/content/uploads/2022/01/1280/720/haddishtiffany-2.jpg",
+    "licence": "Booking photograph, agency record (Fayette County Sheriff's Office, Georgia); published copy",
+    "year": 2022,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "5fc24e78d2e4610a85e894f77a6327725a0bd87cf92624dd68f83a752836565f"
+  },
+  {
+    "path": "mugshots/1897-1933-charles-arthur-williams-alias-willins-nlw-ms-23203b-11r-a-cutout.png",
+    "source_title": "File:Charles Arthur Williams alias Willins (NLW MS 23203B, 11r(a)).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Charles_Arthur_Williams_alias_Willins_%28NLW_MS_23203B%2C_11r%28a%29%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "92a7af610001d74b5bc8499afe1f1ed153f25a56a270eb252e5f6d6342d0cfaa"
+  },
+  {
+    "path": "mugshots/1897-1933-william-harford-evans-of-waverly-hotel-aberystwyth-nlw-ms-23203b-15v-cutout.png",
+    "source_title": "File:William Harford Evans of Waverly Hotel, Aberystwyth (NLW MS 23203B, 15v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/William_Harford_Evans_of_Waverly_Hotel%2C_Aberystwyth_%28NLW_MS_23203B%2C_15v%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "fd50b68d435b3ef67ea2e543050b2563b2ce1cee2f8ccf316c8531c90f94e8a6"
+  },
+  {
+    "path": "mugshots/1897-1933-sarah-mary-edwards-18-servant-of-cwmbreichian-nlw-ms-23203b-29r-cutout.png",
+    "source_title": "File:Sarah Mary Edwards, 18, servant of Cwmbreichian (NLW MS 23203B, 29r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sarah_Mary_Edwards%2C_18%2C_servant_of_Cwmbreichian_%28NLW_MS_23203B%2C_29r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "4d9274d6e300d43223c80f692678288e0d6aa7e2921a52fb33f3600ad7d62692"
+  },
+  {
+    "path": "mugshots/2002-nick-nolte-booking-photograph-california-highway-patrol-2002-cutout.png",
+    "source_title": "Nick Nolte, booking photograph, California Highway Patrol, 2002",
+    "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2018/09/nick20nolte20mug.jpg",
+    "licence": "Booking photograph, agency record (California Highway Patrol); published copy",
+    "year": 2002,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "b04d46b52fd122c9586335560a2b7b53f4c592d4c5922f65f271ae4854e94d3d"
+  },
+  {
+    "path": "mugshots/1897-1933-william-davies-of-llandudno-nlw-ms-23203b-18r-cutout.png",
+    "source_title": "File:William Davies of Llandudno (NLW MS 23203B, 18r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/William_Davies_of_Llandudno_%28NLW_MS_23203B%2C_18r%29.jpg",
+    "licence": "CC0",
+    "year": "1897-1933",
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "b2d1ff595f45f499e242c5553f2beb37bf8bdb6291c03e3f3e2037b65c848e8c"
+  },
+  {
+    "path": "mugshots/1940-irene-lavallee-cutout.png",
+    "source_title": "File:Irene Lavallee.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Irene_Lavallee.jpg",
+    "licence": "Public domain",
+    "year": 1940,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "76c252109cf9be48a267fbe16bad3b59be9b6411ad26b9e4da704e6a924d80c5"
   }
 ]
