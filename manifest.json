@@ -1225,5 +1225,75 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "76c252109cf9be48a267fbe16bad3b59be9b6411ad26b9e4da704e6a924d80c5"
+  },
+  {
+    "path": "mugshots/undated-sarah-cassidy-tyne-wear-archives-and-museums-restored-cutout.png",
+    "source_title": "File:Sarah Cassidy Tyne & Wear Archives and Museums restored.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sarah_Cassidy_Tyne_%26_Wear_Archives_and_Museums_restored.jpg",
+    "licence": "Public domain",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "4e004bd79cc5545a6088c0af7fb7ee29aeed48538ab1b580995fd2162a34a2f6"
+  },
+  {
+    "path": "mugshots/timberlake-2024-cutout.png",
+    "source_title": "Justin Timberlake, booking photograph, Sag Harbor Village Police Department, New York, 2024",
+    "source_url": "https://imgix.ranker.com/user_node_img/67/1337602/original/1337602-photo-u775012516",
+    "licence": "Booking photograph, agency record (Sag Harbor Village Police Department, New York); published copy",
+    "year": 2024,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "d4987f55d5333e41531fb3d8b0581527b6346c2cdb8a8532cb0e91ee0ebbf5f5"
+  },
+  {
+    "path": "mugshots/1897-1933-john-humphrys-carpenter-of-aberystwyth-nlw-ms-23203b-37v-cutout.png",
+    "source_title": "File:John Humphrys, carpenter of Aberystwyth (NLW MS 23203B, 37v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/John_Humphrys%2C_carpenter_of_Aberystwyth_%28NLW_MS_23203B%2C_37v%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "78470cc908b06a96e59bbf2a1e6e8bc4b3b6eb15ac2cbd2f3f16d322d6b55d0e"
+  },
+  {
+    "path": "mugshots/blac-chyna-2016-cutout.png",
+    "source_title": "Blac Chyna, booking photograph, Austin Police Department, Texas, 2016",
+    "source_url": "https://media.cnn.com/api/v1/images/stellar/prod/160130-blac-chyna-mugshot.jpg",
+    "licence": "Booking photograph, agency record (Austin Police Department / Travis County Jail, Texas); published copy",
+    "year": 2016,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "67bdaed3e4f3f231e979301d661e131ddbf82459b8eedff6acb81f50f72b0e71"
+  },
+  {
+    "path": "mugshots/1897-1933-john-williams-ffestiniog-nlw-ms-23203b-3v-cutout.png",
+    "source_title": "File:John Williams, Ffestiniog (NLW MS 23203B, 3v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/John_Williams%2C_Ffestiniog_%28NLW_MS_23203B%2C_3v%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "f00353b178e8708709930289ac9b785d512962ff8d4d7d83dcc0ea48c668addc"
+  },
+  {
+    "path": "mugshots/polizzi-2010-cutout.png",
+    "source_title": "Nicole Polizzi, booking photograph, Seaside Heights Police Department, New Jersey, 2010",
+    "source_url": "https://www.aol.com/articles/20-mugshots-famous-tv-personalities-155154398.html",
+    "licence": "Booking photograph, agency record (Seaside Heights Police Department, New Jersey); published copy",
+    "year": 2010,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "11b7255ddfce6b72e2d0dd0574a2208c38d6715337ab35078017b57b519ffe27"
+  },
+  {
+    "path": "mugshots/1897-1933-walter-chambers-gardener-and-tramp-of-nottingham-nlw-ms-23203b-27r-cutout.png",
+    "source_title": "File:Walter Chambers, gardener and tramp of Nottingham (NLW MS 23203B, 27r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Walter_Chambers%2C_gardener_and_tramp_of_Nottingham_%28NLW_MS_23203B%2C_27r%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "0aab16dd8fb91b34f3ab6fd1f71eb8600c2764f7a6229d1cd4275c4864ccb3d9"
   }
 ]
