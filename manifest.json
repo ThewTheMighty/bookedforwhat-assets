@@ -1295,5 +1295,75 @@
     "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
     "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
     "sha256": "0aab16dd8fb91b34f3ab6fd1f71eb8600c2764f7a6229d1cd4275c4864ccb3d9"
+  },
+  {
+    "path": "mugshots/1999-matthew-mcconaughey-booking-photograph-austin-police-department-1999-cutout.png",
+    "source_title": "Matthew McConaughey, booking photograph, Austin Police Department, 1999",
+    "source_url": "https://img.buzzfeed.com/buzzfeed-static/static/2024-04/22/17/asset/7aa2f4afd6e6/sub-buzz-1121-1713808480-1.jpg",
+    "licence": "Booking photograph, agency record (Austin Police Department, Texas); published copy",
+    "year": 1999,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "b0d641956979b59e0a77867b993a98b06f59e6de6569a2f462384ae7cc2e7013"
+  },
+  {
+    "path": "mugshots/undated-john-robinson-williams-electrician-nlw-ms-23203b-17r-cutout.png",
+    "source_title": "File:John Robinson Williams, electrician (NLW MS 23203B, 17r).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/John_Robinson_Williams%2C_electrician_%28NLW_MS_23203B%2C_17r%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "87e5b03059ff609fecd932f5bc03d1d6e31ca60ba7eb99d8a71f61b68c04ea97"
+  },
+  {
+    "path": "mugshots/1970-suzanne-somers-booking-photograph-san-francisco-11-march-1970-cutout.png",
+    "source_title": "Suzanne Somers, booking photograph, San Francisco, 11 March 1970",
+    "source_url": "https://imgix.ranker.com/user_node_img/107/2129329/original/suzanne-somers-recording-artists-and-groups-photo-u21?auto=format&q=60&fit=crop&fm=pjpg&dpr=2&w=500",
+    "licence": "Booking photograph, agency record (San Francisco Police Department); published copy",
+    "year": 1970,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "f3919549d17edbea8deafff5aaeab32518cdf1bff9208885518f238ff2eead1f"
+  },
+  {
+    "path": "mugshots/undated-agnes-mills-of-berriew-nlw-ms-23203b-13v-cutout.png",
+    "source_title": "File:Agnes Mills of Berriew (NLW MS 23203B, 13v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Agnes_Mills_of_Berriew_%28NLW_MS_23203B%2C_13v%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "a863669bf871994aa1af805192daad30c2d483a5547612cdb09f75caa9ce354f"
+  },
+  {
+    "path": "mugshots/1982-woody-harrelson-booking-photograph-columbus-ohio-police-department-10--cutout.png",
+    "source_title": "Woody Harrelson, booking photograph, Columbus Ohio Police Department, 10 October 1982",
+    "source_url": "https://614now.com/wp-content/uploads/2019/01/suyiuhak5tc21.jpg",
+    "licence": "Booking photograph, agency record (Columbus Ohio Police Department / Franklin County Sheriff's Office); published copy",
+    "year": 1982,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "9670e63550425e40db5e50dc6367a74a723d7c98831826a79e16732c2218525e"
+  },
+  {
+    "path": "mugshots/undated-george-hartley-of-london-nlw-ms-23203b-21v-cutout.png",
+    "source_title": "File:George Hartley of London (NLW MS 23203B, 21v).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/George_Hartley_of_London_%28NLW_MS_23203B%2C_21v%29.jpg",
+    "licence": "CC0",
+    "year": null,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "abd08e1884cab9de5a3889e6d43972b7d68056e7ddb595d98c548c27d84af665"
+  },
+  {
+    "path": "mugshots/1941-germaine-giraud-cutout.png",
+    "source_title": "File:Germaine Giraud.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Germaine_Giraud.jpg",
+    "licence": "Public domain",
+    "year": 1941,
+    "processing": "padded to frame ratio; dual plates cropped to the front view; background left intact",
+    "prepared_on": "github actions runner (sandbox cannot reach wikimedia)",
+    "sha256": "0c4f3af7e91b570073c7e726221e111850c88d2b4fcaab98605cdbb95b5a5629"
   }
 ]
